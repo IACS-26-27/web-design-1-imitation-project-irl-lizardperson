@@ -1,6 +1,12 @@
 /* Code for all screen sizes */
 main {
   background-color: rgb(190, 187, 142);
+  margin-inline: auto;
+}
+
+body {
+  background-image: url(images/bgtile.png);
+  background-repeat: repeat;
 }
 
 .companytext {
@@ -78,8 +84,31 @@ main {
 @media only screen and (max-width: 767px) {
   /* Code for mobile phones only: */
 
+  main {
+    width: 380px;
+  }
+
+  body {
+    background-size: 90px;
+    margin-inline: auto;
+  }
+
   .imagecontainer {
     flex-direction: column;
+  }
+
+  .bottomtext {
+    font-size: large;
+    letter-spacing: 1.5px;
+    max-width: 250px;
+    margin-top: 8px;
+  }
+
+  .smaller-bottomtext {
+    font-size: medium;
+    letter-spacing: 1px;
+    max-width: 250px;
+    margin-top: 7px;
   }
 
   /* Mobile label */
@@ -96,6 +125,20 @@ main {
   /* Code for medium width and bigger : */
 
   /* Laptop label */
+
+  main {
+    width: 835px;
+    height: 535px;
+  }
+
+  body {
+    background-size: 125px;
+  }
+
+  .adpicture {
+    width: 225px;
+  }
+
   main::before {
     content: "Laptop";
     background-color: #45454588;
@@ -107,6 +150,31 @@ main {
 /* BEGIN WIDE SCREEN RULES */
 @media only screen and (min-width: 1400px) {
   /* Code for wide screen only */
+
+  main {
+    width: 980px;
+    height: 575px;
+  }
+
+  body {
+    background-size: 150px;
+  }
+
+  .companytext {
+    font-size: xx-large;
+  }
+
+  .small-companytext {
+    font-size: larger;
+  }
+
+  .bottomtext {
+    font-size: xx-large;
+  }
+
+  .smaller-bottomtext {
+    font-size: larger;
+  }
 
   /* Widescreen label */
   main::before {
