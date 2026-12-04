@@ -1,14 +1,122 @@
 /* Code for all screen sizes */
+main {
+  background-color: rgb(190, 187, 142);
+  margin-inline: auto;
+}
+
+body {
+  background-image: url(images/bgtile.png);
+  background-repeat: repeat;
+}
+
+.companytext {
+  color: rgb(67, 95, 77);
+  font-family: "Cormorant";
+  font-weight: 580;
+  font-style: normal;
+  font-size: x-large;
+  line-height: 28px;
+  margin-top: 28px;
+  letter-spacing: 5px;
+}
+
+.small-companytext {
+  color: rgb(54, 54, 54);
+  font-family: "Cormorant";
+  font-weight: 530;
+  font-style: normal;
+  font-size: medium;
+  line-height: 28px;
+  margin-top: -27px;
+  letter-spacing: 2px;
+}
+
+.bottomtext {
+  color: rgb(18, 18, 18);
+  font-family: "Cormorant";
+  font-weight: 550;
+  font-style: normal;
+  font-size: x-large;
+  line-height: 28px;
+  letter-spacing: 2px;
+  margin-top: 32px;
+}
+
+.smaller-bottomtext {
+  color: rgb(18, 18, 18);
+  font-family: "Cormorant";
+  font-weight: 600;
+  font-style: normal;
+  font-size: small;
+  line-height: 28px;
+  letter-spacing: 1.5px;
+  margin-top: -5px;
+}
+
+.logoimage {
+  margin-top: 32px;
+}
+
+.media-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.allcontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imagecontainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.adpicture {
+  outline: 1px solid rgb(80, 80, 80);
+}
 
 /* BEGIN MOBILE RULES */
 @media only screen and (max-width: 767px) {
   /* Code for mobile phones only: */
+
+  main {
+    width: 380px;
+  }
+
+  body {
+    background-size: 90px;
+    margin-inline: auto;
+  }
+
+  .imagecontainer {
+    flex-direction: column;
+  }
+
+  .bottomtext {
+    font-size: large;
+    letter-spacing: 1.5px;
+    max-width: 250px;
+    margin-top: 8px;
+  }
+
+  .smaller-bottomtext {
+    font-size: medium;
+    letter-spacing: 1px;
+    max-width: 250px;
+    margin-top: 7px;
+  }
 
   /* Mobile label */
   main::before {
     content: "Mobile";
     background-color: #c8787888;
   }
+
   /* End mobile label */
 }
 
@@ -17,10 +125,25 @@
   /* Code for medium width and bigger : */
 
   /* Laptop label */
+
+  main {
+    width: 835px;
+    height: 535px;
+  }
+
+  body {
+    background-size: 125px;
+  }
+
+  .adpicture {
+    width: 225px;
+  }
+
   main::before {
     content: "Laptop";
     background-color: #45454588;
   }
+
   /* End laptop label */
 }
 
@@ -28,11 +151,37 @@
 @media only screen and (min-width: 1400px) {
   /* Code for wide screen only */
 
+  main {
+    width: 980px;
+    height: 575px;
+  }
+
+  body {
+    background-size: 150px;
+  }
+
+  .companytext {
+    font-size: xx-large;
+  }
+
+  .small-companytext {
+    font-size: larger;
+  }
+
+  .bottomtext {
+    font-size: xx-large;
+  }
+
+  .smaller-bottomtext {
+    font-size: larger;
+  }
+
   /* Widescreen label */
   main::before {
     content: "Wide";
     background-color: #00438888;
   }
+
   /* End widescreen label */
 }
 
